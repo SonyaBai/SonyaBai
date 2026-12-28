@@ -75,3 +75,20 @@ I help clients go live on technical products and keep multi-account implementati
 **Solution:** End-to-end model development, evaluation, and deployment workflow in Python.
 
 **Outcome:** A documented path from data preparation and model evaluation to a deployable prediction workflow.
+
+## Additional Data Science Projects
+
+### [Harry Potter Data Analysis](https://github.com/SonyaBai/Harry-Potter-Data-Analysis)
+`Python • Pandas • Statistical Analysis & Visualization`
+
+Data wrangling, statistical analysis, and visualization using Python and Pandas.
+
+### [Halloween Candy Analysis](https://github.com/SonyaBai/Halloween-Candy-Analysis)
+`Python • Jupyter Notebook • Consumer Insights`
+
+Exploratory data analysis of consumer preferences and trends using Python and visualization.
+
+### Face Detection & Recognition
+`Python • TensorFlow • Computer Vision`
+
+Machine learning and computer vision project using TensorFlow to identify and classify faces from image datasets.
